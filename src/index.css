@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Work Sans', sans-serif;
+  background-color: #F4EEE2;
+  color: #1B140F;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+::selection {
+  background-color: #D2662F;
+  color: #F4EEE2;
+}
+
+.focus-ring {
+  outline: none;
+}
+.focus-ring:focus-visible {
+  outline: 2px solid #D2662F;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Coffee ring stain watermark, used as the signature visual */
+.coffee-ring {
+  border: 1.5px solid currentColor;
+  border-radius: 9999px;
+}
